@@ -1,0 +1,21 @@
+.logo {
+    width: 350px;
+    height: 130px;
+    background-color: white;
+}
+
+.header {
+   background-color: orange;
+}
+
+.nav-item a {
+    padding: 0;
+    color: white;
+    margin: 0 5px;
+}
+
+.footer {
+    background-color: rgb(255, 213, 135);
+    color: white
+}
+

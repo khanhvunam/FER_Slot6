@@ -1,0 +1,17 @@
+.card-blue {
+    background-color: #2977ec;
+    color: #0d3c80;
+    border: none;
+}
+
+.card-yellow {
+    background-color: #edc240;
+    color: #4a3600;
+    border: none;
+}
+
+.card-red {
+    background-color: #d14848;
+    color: #4a0d0d;
+    border: none;
+}

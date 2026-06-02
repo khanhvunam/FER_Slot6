@@ -1,0 +1,9 @@
+.row .col {
+  border: 1px solid rgb(162, 160, 160) ;
+  background-color: rgb(213, 213, 213);
+  padding-bottom: 30px;
+}
+
+.creator {
+  background-color: rgb(206, 166, 244);
+}

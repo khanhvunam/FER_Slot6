@@ -1,0 +1,36 @@
+.navbar {
+    background-color: rgb(245, 224, 186)
+}
+
+.nav-link {
+    color: rgb(254, 165, 0);
+}
+
+.banner {
+    background-color: orange;
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: solid 1px silver; 
+}
+
+.profile img{
+    background-color: antiquewhite;
+    height: 350px;
+    width: 100%;
+}
+
+.name {
+    display: flex;
+    width: 100%;
+}
+
+.form {
+    display: flex;
+    width: 100%;
+}
+
+

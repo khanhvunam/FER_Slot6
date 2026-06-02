@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+  </head>
+  <body>
+    <div class="container mt-4">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-6 border p-0">
+          <div class="thong-bao">Thông báo: Vui lòng nhập đầy đủ thông tin</div>
+
+          <div class="noi-dung-form">
+            <h2>Form đặt vé máy bay</h2>
+
+            <form>
+              <div class="o-nhap">
+                <label>Họ tên</label>
+                <div class="cum-nhap">
+                  <span class="xam">👤</span>
+                  <input type="text" placeholder="Họ tên" />
+                  <span class="xam">vnđ</span>
+                </div>
+                <small>Phải nhập 5 ký tự, in hoa...</small>
+              </div>
+
+              <div class="o-nhap">
+                <label>Địa chỉ</label>
+                <input type="text" class="input-thuong" />
+                <small>Phải nhập 5 ký tự, in hoa...</small>
+              </div>
+
+              <div class="row">
+                <div class="col-6 o-nhap">
+                  <label>Đi từ</label>
+                  <select>
+                    <option>Hà Nội</option>
+                  </select>
+                </div>
+                <div class="col-6 o-nhap">
+                  <label>Đến</label>
+                  <select>
+                    <option>Hà Nội</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="o-nhap">
+                <label>Chọn chiều đi (Khứ hồi)</label>
+                <label class="Chon-khoi"><input type="checkbox" /> Đi</label>
+                <label class="Chon-khoi"><input type="checkbox" /> Về</label>
+              </div>
+
+              <button type="button" class="nut-bam">Đặt vé</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
